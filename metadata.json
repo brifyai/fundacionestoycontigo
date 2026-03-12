@@ -1,0 +1,38 @@
+{
+  "name": "Fundación Estoy Contigo",
+  "description": "Bootcamps intensivos de Inteligencia Artificial y tecnología. Conectamos estudiantes con empresas para formación práctica y oportunidades laborales. Programas para estudiantes, profesores y empresas.",
+  "keywords": [
+    "bootcamp IA",
+    "inteligencia artificial",
+    "formación tecnológica",
+    "bootcamp programación",
+    "cursos IA",
+    "educación tecnológica",
+    "prácticas profesionales",
+    "formación empresarial",
+    "bootcamp España",
+    "cursos tecnología",
+    "machine learning",
+    "desarrollo software",
+    "talento tech"
+  ],
+  "author": "Fundación Estoy Contigo",
+  "version": "1.0.0",
+  "language": "es",
+  "url": "https://fundacionestoycontigo.org",
+  "social": {
+    "facebook": "https://www.facebook.com/fundacionestoycontigo",
+    "linkedin": "https://www.linkedin.com/company/fundacionestoycontigo",
+    "twitter": "https://twitter.com/fundacionestoycontigo"
+  },
+  "contact": {
+    "email": "info@fundacionestoycontigo.org",
+    "phone": "+34 XXX XXX XXX"
+  },
+  "seo": {
+    "sitemap": "/sitemap.xml",
+    "robots": "/robots.txt",
+    "manifest": "/site.webmanifest"
+  },
+  "requestFramePermissions": []
+}

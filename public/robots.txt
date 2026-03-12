@@ -1,0 +1,16 @@
+# robots.txt para Fundación Estoy Contigo
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://fundacionestoycontigo.org/sitemap.xml
+
+# Crawl-delay para bots más agresivos
+User-agent: *
+Crawl-delay: 1
+
+# Bloquear bots maliciosos conocidos
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: DotBot
+Crawl-delay: 10

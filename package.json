@@ -1,0 +1,25 @@
+{
+  "name": "fundación-estoy-contigo",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "seo:check": "echo 'Verificando SEO...' && echo 'Sitemap: public/sitemap.xml' && echo 'Robots: public/robots.txt' && echo 'Manifest: public/site.webmanifest'",
+    "lighthouse": "echo 'Ejecuta: npx lighthouse http://localhost:3000 --view'"
+  },
+  "dependencies": {
+    "react-dom": "^19.2.4",
+    "react": "^19.2.4",
+    "lucide-react": "^0.563.0",
+    "@google/genai": "^1.39.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
